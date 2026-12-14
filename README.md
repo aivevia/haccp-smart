@@ -50,3 +50,11 @@ controlo de temperaturas e rastreabilidade.
 
 This repository presents the application.
 The source code is proprietary.
+
+## Anteprima del progetto in sviluppo
+
+![HACCP Smart](Gestione%20HACCP%20digitale%20e%20sicura.png)
+![Controlli HACCP](Immagine%20ChatGPT%2014%20dic%202026%2C%2012_45_57.png)
+![Gestione digitale](Immagine%20ChatGPT%2014%20dic%202026%2C%2012_46_19.png)
+
+Immagini illustrative del progetto in sviluppo.
